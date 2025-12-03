@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;  
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.reset-btn {
+    background: #999;
+    margin-bottom: 0;
+}
+
+.reset-btn:hover {
+    box-shadow: 0 5px 15px rgba(153, 153, 153, 0.4);
+}
+
+.result {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border-left: 4px solid #667eea;
+}
+
+.result.hidden {
+    display: none;
+}
+
+.bmi-value {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.bmi-value span {
+    color: #666;
+    font-size: 14px;
+}
+
+.bmi-value h2 {
+    font-size: 36px;
+    color: #667eea;
+    margin-top: 5px;
+}
+
+.bmi-category {
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.category-underweight {
+    background: #e3f2fd;
+    color: #1565c0;
+}
+
+.category-normal {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.category-overweight {
+    background: #fff3e0;
+    color: #e65100;
+}
+
+.category-obese {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.bmi-info {
+    font-size: 13px;
+    color: #666;
+}
+
+.bmi-info strong {
+    display: block;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.bmi-info ul {
+    list-style: none;
+    margin-left: 0;
+}
+
+.bmi-info li {
+    padding: 4px 0;
+    padding-left: 15px;
+    position: relative;
+}
+
+.bmi-info li:before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #667eea;
+}
